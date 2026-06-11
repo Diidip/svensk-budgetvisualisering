@@ -89,9 +89,7 @@ st.markdown('<div class="section-label">Vad kan du utforska?</div>', unsafe_allo
 def _card(icon: str, title: str, desc: str, page: str | None = None) -> str:
     link = f'<a href="/{page}" class="card-link" aria-label="{title}"></a>' if page else ""
     return (
-        '<div class="feature-card">'
-        + link
-        + f'<div class="feature-icon">{icon}</div>'
+        '<div class="feature-card">' + link + f'<div class="feature-icon">{icon}</div>'
         f'<div class="feature-title">{title}</div>'
         f'<div class="feature-desc">{desc}</div>'
         "</div>"
